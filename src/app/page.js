@@ -2,7 +2,7 @@ import Hero from "@/components/Hero";
 import SkillCard from "@/components/SkillCard";
 import Kartu from "@/components/Kartu";
 
-const hobi = ["Bermain game", "Membaca komik", "Mendesain poster"];
+const hobi = ["Bermain game", "Bersepeda", "Memasak"];
 
 const rencana = [
   "Menuntaskan Kelas Industri UBIG sampai Semester 4",
